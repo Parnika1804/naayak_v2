@@ -1,0 +1,101 @@
+complaint_text,department,department_email,urgency
+Dwarka sector 6 mein 3 din se paani nahi aa raha hai,Delhi Jal Board,cgro@delhijalboard.nic.in,High
+There is no water supply in Rohini sector 14 since 2 days,Delhi Jal Board,cgro@delhijalboard.nic.in,Medium
+Hamare area mein paani ki pipe toot gayi hai aur sadak par paani bhar gaya hai,Delhi Jal Board,cgro@delhijalboard.nic.in,High
+Water pipeline is leaking near Karol Bagh market causing wastage,Delhi Jal Board,cgro@delhijalboard.nic.in,Medium
+Janakpuri mein peene ka paani bahut ganda aa raha hai,Delhi Jal Board,cgro@delhijalboard.nic.in,High
+No water supply in Mayur Vihar Phase 1 for the past 4 days,Delhi Jal Board,cgro@delhijalboard.nic.in,High
+Paani ki motor kharab ho gayi hai aur colony mein paani nahi aa raha,Delhi Jal Board,cgro@delhijalboard.nic.in,Medium
+Water tanker has not come to Vasant Kunj for 3 days,Delhi Jal Board,cgro@delhijalboard.nic.in,High
+Pitampura mein paani ka pressure bahut kam hai,Delhi Jal Board,cgro@delhijalboard.nic.in,Low
+DJB water meter is showing wrong reading in Lajpat Nagar,Delhi Jal Board,cgro@delhijalboard.nic.in,Low
+Okhla mein kal se bijli nahi hai ghar mein budhay mareezon ko bahut takleef ho rahi hai,BSES Rajdhani,customercare@bsesdelhi.com,High
+Power cut in Saket for more than 8 hours today,BSES Rajdhani,customercare@bsesdelhi.com,High
+Hamare ghar mein bijli ka meter galat reading de raha hai,BSES Rajdhani,customercare@bsesdelhi.com,Low
+Electricity bill is extremely high this month without any reason in Dwarka,BSES Rajdhani,customercare@bsesdelhi.com,Low
+Transformer blast hua hai Rohini sector 11 mein,BSES Rajdhani,customercare@bsesdelhi.com,High
+Frequent power cuts in Janakpuri every evening for past one week,BSES Rajdhani,customercare@bsesdelhi.com,Medium
+Bijli ki taar sadak par gir gayi hai Karol Bagh mein bahut khatarnak hai,BSES Rajdhani,customercare@bsesdelhi.com,High
+No electricity in Lajpat Nagar since morning due to transformer fault,BSES Rajdhani,customercare@bsesdelhi.com,Medium
+Electricity connection was wrongly disconnected in Mayur Vihar,BSES Rajdhani,customercare@bsesdelhi.com,Medium
+Street lights not working in Pitampura sector 21 for past 2 weeks,BSES Rajdhani,customercare@bsesdelhi.com,Low
+Rohini sector 14 ch sadak te bahut vadde khade ne gadiyan kharab ho rahi ne,PWD Delhi,pwd-delhi@nic.in,Medium
+Large potholes on Ring Road near Lajpat Nagar causing accidents,PWD Delhi,pwd-delhi@nic.in,High
+Sadak bilkul toot gayi hai Dwarka sector 23 mein koi repair nahi kar raha,PWD Delhi,pwd-delhi@nic.in,Medium
+Road near Karol Bagh flyover is completely broken and dangerous,PWD Delhi,pwd-delhi@nic.in,High
+Footpath is blocked by encroachment in Vasant Kunj,PWD Delhi,pwd-delhi@nic.in,Low
+Road divider broken in Pitampura causing traffic accidents,PWD Delhi,pwd-delhi@nic.in,High
+NH 48 par bahut bade bade gaddhe hain accident ho sakta hai,PWD Delhi,pwd-delhi@nic.in,High
+Road construction incomplete in Janakpuri since 6 months,PWD Delhi,pwd-delhi@nic.in,Medium
+Flyover near Mayur Vihar has cracks and needs urgent repair,PWD Delhi,pwd-delhi@nic.in,High
+Speed breaker broken in Saket residential area,PWD Delhi,pwd-delhi@nic.in,Low
+Hamare area mein MCD ne kuda uthana band kar diya hai 5 din se,MCD,mcdonline@nic.in,Medium
+Garbage not collected in Rohini sector 22 for past one week,MCD,mcdonline@nic.in,Medium
+Kude ka dhera hamare ghar ke samne lag gaya hai koi nahi utha raha,MCD,mcdonline@nic.in,Medium
+Illegal construction happening near Lajpat Nagar market,MCD,mcdonline@nic.in,Medium
+Stray dogs menace in Dwarka sector 10 please take action,MCD,mcdonline@nic.in,High
+Open drain in Karol Bagh causing smell and mosquitoes,MCD,mcdonline@nic.in,Medium
+Sewage water overflow on road in Okhla Phase 2,MCD,mcdonline@nic.in,High
+Public toilet near Pitampura market is very dirty and not cleaned,MCD,mcdonline@nic.in,Low
+Encroachment on footpath by shopkeepers in Janakpuri,MCD,mcdonline@nic.in,Low
+Dead animal lying on road in Vasant Kunj not removed for 2 days,MCD,mcdonline@nic.in,Medium
+Hamare area mein government hospital mein doctor nahi aate,Delhi Health Services,dghs@delhi.gov.in,High
+No medicines available at dispensary in Rohini for past 1 week,Delhi Health Services,dghs@delhi.gov.in,High
+Doctor at Dwarka government hospital is very rude to patients,Delhi Health Services,dghs@delhi.gov.in,Medium
+Ambulance did not come when called for emergency in Okhla,Delhi Health Services,dghs@delhi.gov.in,High
+Government hospital in Janakpuri has no proper facilities for patients,Delhi Health Services,dghs@delhi.gov.in,Medium
+Medicines are being sold at high price in hospital pharmacy in Saket,Delhi Health Services,dghs@delhi.gov.in,Medium
+No female doctor available at government clinic in Mayur Vihar,Delhi Health Services,dghs@delhi.gov.in,Medium
+Hospital staff demanding bribe for treatment in Lajpat Nagar,Delhi Health Services,dghs@delhi.gov.in,High
+Dengue cases increasing in Pitampura no fumigation being done,Delhi Health Services,dghs@delhi.gov.in,High
+Blood bank empty at government hospital in Vasant Kunj,Delhi Health Services,dghs@delhi.gov.in,High
+Hamare school mein teacher nahi aate regularly,Directorate of Education Delhi,doe@delhi.gov.in,Medium
+Government school in Rohini has no proper toilets for students,Directorate of Education Delhi,doe@delhi.gov.in,Medium
+Midday meal quality is very poor in Dwarka government school,Directorate of Education Delhi,doe@delhi.gov.in,Medium
+Principal of government school in Okhla is demanding donation,Directorate of Education Delhi,doe@delhi.gov.in,High
+No benches and desks available for students in Janakpuri school,Directorate of Education Delhi,doe@delhi.gov.in,Medium
+Teacher harassing students in government school in Karol Bagh,Directorate of Education Delhi,doe@delhi.gov.in,High
+School building in Mayur Vihar is in very bad condition,Directorate of Education Delhi,doe@delhi.gov.in,Medium
+Scholarship amount not received by students in Pitampura,Directorate of Education Delhi,doe@delhi.gov.in,Medium
+No computer lab in government school in Vasant Kunj,Directorate of Education Delhi,doe@delhi.gov.in,Low
+Admission being denied wrongly to students in Lajpat Nagar school,Directorate of Education Delhi,doe@delhi.gov.in,Medium
+Police wale hamare complaint nahi likh rahe,Delhi Police,cp@delhipolice.gov.in,High
+Chain snatching incident in Rohini police not taking action,Delhi Police,cp@delhipolice.gov.in,High
+Police demanding bribe in Dwarka to register FIR,Delhi Police,cp@delhipolice.gov.in,High
+Theft happened in our house in Okhla police not responding,Delhi Police,cp@delhipolice.gov.in,High
+Rowdy elements troubling residents in Janakpuri police doing nothing,Delhi Police,cp@delhipolice.gov.in,Medium
+Traffic police harassing auto drivers in Karol Bagh,Delhi Police,cp@delhipolice.gov.in,Medium
+Eve teasing incident in Mayur Vihar police not filing complaint,Delhi Police,cp@delhipolice.gov.in,High
+Illegal parking mafia operating in Pitampura with police support,Delhi Police,cp@delhipolice.gov.in,Medium
+Loud noise from party at night in Vasant Kunj police not responding,Delhi Police,cp@delhipolice.gov.in,Low
+Missing person complaint not registered by Saket police station,Delhi Police,cp@delhipolice.gov.in,High
+Hamare ration card mein naam nahi jud raha,Delhi Food and Civil Supplies,dfsc@nic.in,Medium
+Ration shop owner not giving full quantity of ration in Rohini,Delhi Food and Civil Supplies,dfsc@nic.in,High
+Ration dealer demanding extra money in Dwarka,Delhi Food and Civil Supplies,dfsc@nic.in,High
+Ration card application rejected without reason in Okhla,Delhi Food and Civil Supplies,dfsc@nic.in,Medium
+PDS shop closed for past 2 weeks in Janakpuri,Delhi Food and Civil Supplies,dfsc@nic.in,High
+Poor quality wheat being distributed at ration shop in Karol Bagh,Delhi Food and Civil Supplies,dfsc@nic.in,Medium
+Ration shop not opening on time in Mayur Vihar,Delhi Food and Civil Supplies,dfsc@nic.in,Low
+Name removed from ration card without any notice in Pitampura,Delhi Food and Civil Supplies,dfsc@nic.in,Medium
+Ration not distributed for 2 months in Vasant Kunj area,Delhi Food and Civil Supplies,dfsc@nic.in,High
+Kerosene quota not given by dealer in Lajpat Nagar,Delhi Food and Civil Supplies,dfsc@nic.in,Medium
+Hamare zameen ka patta nahi mila abhi tak,Delhi Revenue Department,revenue@delhi.gov.in,Medium
+Land records showing wrong owner name in Rohini,Delhi Revenue Department,revenue@delhi.gov.in,Medium
+Property documents not being updated in Dwarka revenue office,Delhi Revenue Department,revenue@delhi.gov.in,Low
+Illegal encroachment on government land in Okhla no action taken,Delhi Revenue Department,revenue@delhi.gov.in,Medium
+Revenue officer demanding bribe for mutation of property in Janakpuri,Delhi Revenue Department,revenue@delhi.gov.in,High
+Circle rate certificate not being issued in Karol Bagh,Delhi Revenue Department,revenue@delhi.gov.in,Low
+Domicile certificate application pending for 6 months in Mayur Vihar,Delhi Revenue Department,revenue@delhi.gov.in,Medium
+Land boundary dispute not resolved by revenue department in Pitampura,Delhi Revenue Department,revenue@delhi.gov.in,Medium
+Property tax records showing wrong area in Vasant Kunj,Delhi Revenue Department,revenue@delhi.gov.in,Low
+NOC from revenue department pending since 3 months in Saket,Delhi Revenue Department,revenue@delhi.gov.in,Medium
+Hamare budhape ki pension band ho gayi hai,Delhi Social Welfare Department,dsw@delhi.gov.in,High
+Widow pension not received for past 3 months in Rohini,Delhi Social Welfare Department,dsw@delhi.gov.in,High
+Disability certificate application rejected without reason in Dwarka,Delhi Social Welfare Department,dsw@delhi.gov.in,Medium
+Old age pension amount not credited to account in Okhla,Delhi Social Welfare Department,dsw@delhi.gov.in,High
+Social welfare officer not meeting applicants in Janakpuri,Delhi Social Welfare Department,dsw@delhi.gov.in,Medium
+Scholarship for SC students not disbursed in Karol Bagh,Delhi Social Welfare Department,dsw@delhi.gov.in,Medium
+Pension application pending for 8 months in Mayur Vihar,Delhi Social Welfare Department,dsw@delhi.gov.in,High
+Divyang certificate not being issued in Pitampura,Delhi Social Welfare Department,dsw@delhi.gov.in,Medium
+Financial assistance for girl child scheme not processed in Vasant Kunj,Delhi Social Welfare Department,dsw@delhi.gov.in,Medium
+Orphan child benefit scheme application ignored in Lajpat Nagar,Delhi Social Welfare Department,dsw@delhi.gov.in,High
